@@ -1,0 +1,30 @@
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Informations sensibles
+.env
+.env.*
+kaggle.json
+.streamlit/secrets.toml
+
+# Donnees et modeles volumineux
+data/
+models/
+stv_beats_v2_resultats/
+stv_beats_v3_resultats/
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Fichiers temporaires
+*.log
+Thumbs.db
+.DS_Store
